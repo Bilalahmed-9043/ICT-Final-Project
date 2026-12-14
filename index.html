@@ -722,3 +722,117 @@
 
     </section>
 
+    <section class="contact section" id="contact">
+
+        <p class="small-heading">WE WOULD LOVE TO HEAR FROM YOU</p>
+
+        <h2>CONNECT WITH EMBERRA</h2>
+
+        <p>
+            Interested in discovering your next signature fragrance?
+            Get in touch with us.
+        </p>
+
+        <div class="contact-buttons">
+
+            <a href="https://www.instagram.com/emberra._.pk/"
+                target="_blank"
+                class="gold-button">
+                INSTAGRAM
+            </a>
+
+            <button class="gold-button"
+                onclick="contactOnWhatsApp()">
+                WHATSAPP
+            </button>
+
+        </div>
+
+        <p class="instagram-handle">@emberra._.pk</p>
+
+    </section>
+
+
+    <footer>
+
+        <h2>EMBERRA</h2>
+
+        <p>Elegance in Every Drop.</p>
+
+        <p class="copyright">
+            &copy; 2026 EMBERRA. All Rights Reserved.
+        </p>
+
+    </footer>
+
+    <script>
+
+
+        var whatsappNumber = "03308432118";
+
+
+        function toggleDetails(id, button) {
+
+            var details = document.getElementById(id);
+
+            if (details.style.display === "block") {
+
+                details.style.display = "none";
+                button.innerHTML = "View Details";
+
+            } else {
+
+                details.style.display = "block";
+                button.innerHTML = "Hide Details";
+
+            }
+
+        }
+
+
+        function orderOnWhatsApp(productName, price) {
+
+            if (whatsappNumber === "923XXXXXXXXX") {
+
+                alert("Please add your WhatsApp business number in the JavaScript section first.");
+
+            } else {
+
+                var message = "Hello EMBERRA! I am interested in " +
+                    productName + ". Listed price: PKR " + price +
+                    ". Please share further details.";
+
+                var whatsappLink = "https://wa.me/" +
+                    whatsappNumber + "?text=" + encodeURIComponent(message);
+
+                window.open(whatsappLink, "_blank");
+
+            }
+
+        }
+
+
+        function contactOnWhatsApp() {
+
+            if (whatsappNumber === "923XXXXXXXXX") {
+
+                alert("Please add your WhatsApp business number in the JavaScript section first.");
+
+            } else {
+
+                var message = "Hello EMBERRA! I would like to know more about your fragrances.";
+
+                var whatsappLink = "https://wa.me/" +
+                    whatsappNumber + "?text=" + encodeURIComponent(message);
+
+                window.open(whatsappLink, "_blank");
+
+            }
+
+        }
+
+    </script>
+
+</body>
+
+</html>
