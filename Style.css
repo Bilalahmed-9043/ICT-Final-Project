@@ -127,6 +127,7 @@ header {
     border: 1px solid #8c7038;
 }
 
+
 .gold-button {
     display: inline-block;
 
@@ -221,7 +222,6 @@ header {
 
     margin-bottom: 30px;
 }
-
 
 .product-container {
     display: flex;
@@ -336,7 +336,6 @@ header {
     color: #151515;
 }
 
-
 .product-details {
     display: none;
 
@@ -352,7 +351,6 @@ header {
 .product-details p {
     margin: 7px 0;
 }
-
 
 .testers {
     background-color: #f4efe5;
@@ -433,7 +431,6 @@ header {
     letter-spacing: 1px;
 }
 
-
 .contact {
     background-color: #191919;
     text-align: center;
@@ -470,7 +467,6 @@ button.gold-button {
     letter-spacing: 2px;
 }
 
-
 footer {
     background-color: #101010;
 
@@ -496,7 +492,6 @@ footer p {
 .copyright {
     margin-top: 25px;
 }
-
 
 @media screen and (max-width: 850px) {
 
